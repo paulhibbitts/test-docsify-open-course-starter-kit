@@ -9,6 +9,8 @@
 
 > This is a starter kit to quickly create a Markdown-based open course site with the site generator [Docsify](https://docsify.js.org) (v5 Preview). Global navigation elements can be hidden for seamlessly embedding pages (i.e., into an LMS). Includes an optional "Edit this Page" link.
 
+**Want your own weeks and dates first?** The [Docsify Guide and Course Jumpstart](https://docsify-jumpstart.hibbittsdesign.org/) lays out a new course with your own weeks, dates and LMS links, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
+
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
 📸 Docsify Open Course Screenshots
