@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.8](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.8)
-### XX/XX/2026
+### 12/07/2026
 
 **Improved:**
 * Buttons have white text in dark mode too, so they meet WCAG AA contrast
