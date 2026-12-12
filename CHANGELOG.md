@@ -5,6 +5,7 @@
 
 **Improved:**
 * Embedly's script loads only on pages with a preview card (`embedly-card`), as in Docsify-This
+* Mermaid diagrams are on by default, as in Docsify-This – Mermaid still loads only on pages with a diagram
 
 ## [v2.3.11](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.11)
 ### XX/XX/2026
